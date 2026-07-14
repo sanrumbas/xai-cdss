@@ -1,0 +1,13 @@
+streamlit
+tensorflow
+opencv-python
+numpy
+matplotlib
+scikit-learn
+seaborn
+lime
+shap
+fastapi
+uvicorn
+pandas
+scikit-image
